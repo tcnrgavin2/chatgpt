@@ -4,20 +4,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="暖日烘焙坊，提供每日新鮮手作麵包、蛋糕與甜點。">
-  <title>暖日烘焙 SUNRISE BAKERY</title>
+  <meta name="description" content="海潮烘焙，帶來清新海風般的每日手作麵包、蛋糕與甜點。">
+  <title>海潮烘焙 BLUE TIDE BAKERY</title>
 
   <style>
     /* CSS:BASE */
     :root {
-      --primary: #9b6847;
-      --primary-dark: #70452e;
-      --cream: #fbf7f0;
-      --light: #f2e8da;
-      --text: #40352d;
-      --muted: #897b70;
+      --primary: #2586a8;
+      --primary-dark: #155d75;
+      --cream: #f4fbfc;
+      --light: #dceff2;
+      --text: #173d49;
+      --muted: #667f86;
       --white: #fff;
-      --shadow: 0 12px 35px rgba(75, 48, 30, .09);
+      --shadow: 0 12px 35px rgba(22, 93, 117, .12);
     }
 
     * {
@@ -106,8 +106,9 @@
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(251, 247, 240, .96);
-      box-shadow: 0 2px 15px rgba(0,0,0,.05);
+      background: rgba(244, 251, 252, .94);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 2px 15px rgba(21, 93, 117, .08);
     }
 
     .nav {
@@ -164,8 +165,8 @@
       position: relative;
       overflow: hidden;
       background:
-        radial-gradient(circle at 30% 30%, #f8dfbd, transparent 40%),
-        linear-gradient(135deg, #d7a77e, #8d5d3e);
+        radial-gradient(circle at 30% 30%, #bce8ec, transparent 40%),
+        linear-gradient(135deg, #63bdc9, #1b718b);
     }
 
     .image-frame img {
@@ -187,8 +188,8 @@
       color: rgba(255,255,255,.9);
       font-size: 42px;
       background:
-        radial-gradient(circle at 25% 30%, #f3d3aa, transparent 40%),
-        linear-gradient(135deg, #bd8a60, #70452e);
+        radial-gradient(circle at 25% 30%, rgba(255,255,255,.55), transparent 40%),
+        linear-gradient(135deg, #71c8d3, #17677f);
     }
 
     /* CSS:HERO */
@@ -221,7 +222,8 @@
 
     .hero-image {
       height: 440px;
-      border-radius: 48% 48% 12px 12px;
+      border-radius: 48% 48% 24px 24px;
+      border: 6px solid rgba(255,255,255,.75);
       box-shadow: var(--shadow);
     }
 
@@ -268,7 +270,7 @@
 
     .filter-btn {
       padding: 8px 20px;
-      border: 1px solid #d8c5b2;
+      border: 1px solid #acd5dc;
       border-radius: 25px;
       background: transparent;
       color: var(--text);
@@ -372,8 +374,8 @@
       text-align: center;
       color: white;
       background:
-        linear-gradient(rgba(68,40,24,.65), rgba(68,40,24,.7)),
-        linear-gradient(135deg, #b98b64, #70452e);
+        linear-gradient(rgba(21,93,117,.72), rgba(21,93,117,.78)),
+        linear-gradient(135deg, #67c7d1, #155d75);
     }
 
     .promotion h2 {
@@ -421,7 +423,7 @@
     .contact-form textarea {
       width: 100%;
       padding: 13px 15px;
-      border: 1px solid #dfd1c2;
+      border: 1px solid #b6d7dc;
       border-radius: 8px;
       background: white;
       outline: none;
@@ -500,7 +502,7 @@
       justify-content: space-between;
       gap: 12px;
       padding: 14px 0;
-      border-bottom: 1px solid #e7dacc;
+      border-bottom: 1px solid #d5e8eb;
     }
 
     .cart-item small {
@@ -533,7 +535,7 @@
     /* CSS:FOOTER */
     footer {
       padding: 30px 15px;
-      background: #47352a;
+      background: #123f50;
       color: white;
       text-align: center;
       font-size: 13px;
@@ -635,8 +637,8 @@
   <header class="site-header">
     <div class="container nav">
       <a href="#home" class="logo">
-        暖日烘焙
-        <small>SUNRISE BAKERY</small>
+        海潮烘焙
+        <small>BLUE TIDE BAKERY</small>
       </a>
 
       <button class="menu-toggle" id="menuToggle" aria-label="開啟選單">☰</button>
@@ -659,11 +661,11 @@
     <!-- HTML:HERO -->
     <section class="container hero" id="home">
       <div class="hero-content">
-        <span>FRESH BAKED EVERY DAY</span>
-        <h1>用一份甜點，<br>收藏生活的美好。</h1>
+        <span>FRESH BAKED BY THE SEA</span>
+        <h1>帶著海風的清新，<br>烘焙每一份美好。</h1>
         <p>
-          每一天，從新鮮出爐的香氣開始。
-          嚴選天然食材，以手作溫度製作每一份麵包與甜點。
+          每一天，從海風與陽光開始。
+          嚴選天然食材，以清爽口感與手作溫度，製作每一份麵包與甜點。
         </p>
         <a href="#products" class="btn">探索人氣商品 →</a>
       </div>
@@ -688,13 +690,13 @@
 
         <div class="feature-grid">
           <article class="feature-card">
-            <div class="feature-icon">🌾</div>
+            <div class="feature-icon">🌊</div>
             <h3>嚴選天然食材</h3>
-            <p>挑選優質原料，不添加多餘的人工香料。</p>
+            <p>挑選優質原料，保留最清新純粹的風味。</p>
           </article>
 
           <article class="feature-card">
-            <div class="feature-icon">🥖</div>
+            <div class="feature-icon">🐚</div>
             <h3>每日新鮮現做</h3>
             <p>每天新鮮製作，讓您品嚐最自然的美味。</p>
           </article>
@@ -702,7 +704,7 @@
           <article class="feature-card">
             <div class="feature-icon">❤️</div>
             <h3>職人手作溫度</h3>
-            <p>從揉麵到烘焙，每個步驟都用心對待。</p>
+            <p>從揉製到烘焙，每個細節都蘊含海岸般的從容。</p>
           </article>
         </div>
       </div>
@@ -830,14 +832,14 @@
 
         <div class="story-content">
           <span>OUR STORY</span>
-          <h2>一份麵包，一份溫暖。</h2>
+          <h2>一份麵包，一段海岸的記憶。</h2>
           <p>
-            暖日烘焙坊相信，美好的生活不需要太複雜。
-            一杯咖啡、一份剛出爐的麵包，就能讓平凡的一天充滿幸福。
+            海潮烘焙相信，美好的生活不需要太複雜。
+            一杯飲品、一份剛出爐的麵包，就能讓平凡的一天充滿海風般的舒暢。
           </p>
           <p>
             我們堅持使用優質食材，透過細心製作與溫度掌控，
-            將每一份用心送到您的手中。
+            將清新與幸福送到您的手中。
           </p>
           <a href="#contact" class="btn">聯絡我們</a>
         </div>
@@ -846,8 +848,8 @@
 
     <!-- HTML:PROMOTION -->
     <section class="promotion">
-      <h2>讓美味，成為每天的小確幸。</h2>
-      <p>新鮮手作、每日出爐，歡迎來店品嚐。</p>
+      <h2>讓每一天，都像海風般清新。</h2>
+      <p>每日手作、清爽出爐，歡迎來店品嚐。</p>
       <a href="#products" class="btn">立即選購</a>
     </section>
 
@@ -862,7 +864,7 @@
 
         <div class="contact-layout">
           <div class="contact-info">
-            <h3>暖日烘焙 SUNRISE BAKERY</h3>
+            <h3>海潮烘焙 BLUE TIDE BAKERY</h3>
             <p>📍 地址：台中市（請填入店面地址）</p>
             <p>☎ 電話：04-1234-5678</p>
             <p>✉ Email：hello@example.com</p>
@@ -905,8 +907,8 @@
 
   <!-- HTML:FOOTER -->
   <footer>
-    <p>© 2026 暖日烘焙 SUNRISE BAKERY. All Rights Reserved.</p>
-    <p>用心烘焙，分享每一份幸福。</p>
+    <p>© 2026 海潮烘焙 BLUE TIDE BAKERY. All Rights Reserved.</p>
+    <p>向海而生，用心烘焙每一份幸福。</p>
   </footer>
 
   <script>
